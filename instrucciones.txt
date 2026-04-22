@@ -1,0 +1,22 @@
+Optimiza el archivo index.html que ya creaste en C:\Users\Diseño CATO\Documents\Materiales Felipe\Planificador\index.html
+
+Prioriza la experiencia móvil, especialmente para iPhone 11 (pantalla 6.1 pulgadas, 414x896px). Debe sentirse como una app nativa de iOS.
+
+CAMBIOS DE DISEÑO MÓVIL:
+- Botones grandes mínimo 48px de alto, fáciles de tocar con el dedo
+- Tipografía más grande y legible en pantalla pequeña
+- Espaciado generoso entre elementos para no tocar el equivocado
+- Navegación inferior fija (tab bar) en lugar de menú lateral o superior
+- Gestos: deslizar una tarea a la derecha para completarla, a la izquierda para eliminarla
+- Safe area respetada (notch y barra inferior del iPhone)
+- Sin hover effects, reemplazar por touch feedback (animación al tocar)
+
+TÉCNICO:
+- Agregar meta viewport correcto
+- Agregar manifest.json y meta tags para que se pueda instalar como PWA (Progressive Web App) en el iPhone desde Safari
+- Agregar meta theme-color
+- Prevenir zoom al tocar inputs
+- Scroll suave y natural tipo iOS
+- Que funcione offline con Service Worker básico
+
+El archivo principal sigue siendo un solo index.html, modifica el existente directamente.
